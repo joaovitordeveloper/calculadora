@@ -6,8 +6,8 @@ class MainWindow(QMainWindow):
 
         # configuração do layout basico
         self.cw = QWidget()
-        self.vlayout = QVBoxLayout()
-        self.cw.setLayout(self.vlayout)
+        self.vLayout = QVBoxLayout()
+        self.cw.setLayout(self.vLayout)
         self.setCentralWidget(self.cw)
 
 
@@ -21,5 +21,5 @@ class MainWindow(QMainWindow):
         self.adjustSize()
         self.setFixedSize(self.width(), self.height())
 
-    def addToVLayout(self, widget: QWidget):
-        self.vlayout.addWidget(widget)
+    def addWidgetToVLayout(self, widget: QWidget):
+        self.vLayout.addWidget(widget)
